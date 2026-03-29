@@ -1,0 +1,28 @@
+{
+  "name": "solguard-backend",
+  "version": "1.0.0",
+  "description": "SolGuard API Backend",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.20.1",
+    "@coral-xyz/anchor": "^0.30.0",
+    "helius-sdk": "^1.2.6",
+    "@kamino-finance/klend-sdk": "^2.0.0",
+    "@solana/web3.js": "^1.91.8",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.12.12",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.4.5"
+  }
+}
